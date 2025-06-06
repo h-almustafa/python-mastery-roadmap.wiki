@@ -1,18 +1,23 @@
-# Phase 1: Core Python & Automation
+ # Phase 3: Data Science & ML
 
 ## 🎯 Learning Goals
-- Python syntax, variables, loops, functions
-- File handling, modules, scripting
-- CLI automation projects
+- Numpy, Pandas, Matplotlib, Seaborn
+- Data cleaning, analysis, visualization
+- Scikit-learn basics
+- Supervised ML: classification, regression
 
 ## 📦 Tools
-- VS Code, Python 3.12+
-- Git, PowerShell / Terminal
+- JupyterLab / VS Code Notebooks
+- pandas, numpy, matplotlib, seaborn
+- scikit-learn
 
 ## 🛠️ Hands-on Projects
-- File Organizer CLI
-- Automation scripts (renamer, downloader, etc.)
+- COVID Data Explorer (Pandas, plots)
+- Iris Classifier (scikit-learn)
+- CSV Dataset Cleaner & Analyzer
 
 ## 📝 Weeks
-- [Week 1 - Syntax, Variables, Conditions](Week-1-Core-Python)
-- Week 2 - Loops, Functions, File Handling
+- Week 7 - Numpy & Pandas Basics
+- Week 8 - Data Cleaning & Viz
+- Week 9 - Intro to ML + scikit-learn
+- Week 10 - ML Projects
