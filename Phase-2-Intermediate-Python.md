@@ -1,18 +1,24 @@
-# Phase 1: Core Python & Automation
+ # Phase 2: Intermediate Python
 
 ## 🎯 Learning Goals
-- Python syntax, variables, loops, functions
-- File handling, modules, scripting
-- CLI automation projects
+- Object-Oriented Programming (OOP)
+- Error handling & debugging
+- Working with files, CSV, JSON, APIs
+- Virtual environments & packaging
+- Testing with `unittest` and `pytest`
 
 ## 📦 Tools
-- VS Code, Python 3.12+
-- Git, PowerShell / Terminal
+- VS Code
+- Python 3.12+
+- `venv`, `pip`, `pytest`, Postman
 
 ## 🛠️ Hands-on Projects
-- File Organizer CLI
-- Automation scripts (renamer, downloader, etc.)
+- Expense Tracker (OOP)
+- JSON API data parser
+- CLI Todo App with persistence
 
 ## 📝 Weeks
-- [Week 1 - Syntax, Variables, Conditions](Week-1-Core-Python)
-- Week 2 - Loops, Functions, File Handling
+- Week 3 - OOP & Classes
+- Week 4 - Working with Files, CSV, JSON
+- Week 5 - APIs & Error Handling
+- Week 6 - Virtual Envs & Testing
