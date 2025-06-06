@@ -1,18 +1,23 @@
-# Phase 1: Core Python & Automation
+ # Phase 4: Web Development (Flask, Django, APIs)
 
 ## 🎯 Learning Goals
-- Python syntax, variables, loops, functions
-- File handling, modules, scripting
-- CLI automation projects
+- Flask basics, routing, templates
+- Django framework essentials
+- REST APIs with Flask/Django
+- HTML, CSS, Bootstrap basics
 
 ## 📦 Tools
-- VS Code, Python 3.12+
-- Git, PowerShell / Terminal
+- Flask, Django
+- Postman, Insomnia (API testing)
+- SQLite, Django ORM
 
 ## 🛠️ Hands-on Projects
-- File Organizer CLI
-- Automation scripts (renamer, downloader, etc.)
+- Flask Notes App
+- Django Blog App
+- RESTful Weather API
 
 ## 📝 Weeks
-- [Week 1 - Syntax, Variables, Conditions](Week-1-Core-Python)
-- Week 2 - Loops, Functions, File Handling
+- Week 11 - Flask Basics
+- Week 12 - Django Basics & ORM
+- Week 13 - APIs & Backend Logic
+- Week 14 - Mini Full-Stack Project
