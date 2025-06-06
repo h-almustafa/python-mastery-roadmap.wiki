@@ -1,18 +1,23 @@
-# Phase 1: Core Python & Automation
+ # Phase 5: Advanced Python
 
 ## 🎯 Learning Goals
-- Python syntax, variables, loops, functions
-- File handling, modules, scripting
-- CLI automation projects
+- Advanced OOP, Decorators, Generators
+- Functional Programming
+- Multithreading & AsyncIO
+- Design Patterns
 
 ## 📦 Tools
-- VS Code, Python 3.12+
-- Git, PowerShell / Terminal
+- `asyncio`, `concurrent.futures`
+- `itertools`, `functools`
+- `typing`, `mypy` (type hinting)
 
 ## 🛠️ Hands-on Projects
-- File Organizer CLI
-- Automation scripts (renamer, downloader, etc.)
+- Threaded Web Scraper
+- Async Stock Price Fetcher
+- Decorator-based Logger
 
 ## 📝 Weeks
-- [Week 1 - Syntax, Variables, Conditions](Week-1-Core-Python)
-- Week 2 - Loops, Functions, File Handling
+- Week 15 - Advanced OOP, Decorators
+- Week 16 - Functional & Generators
+- Week 17 - AsyncIO & Multithreading
+- Week 18 - Design Patterns
