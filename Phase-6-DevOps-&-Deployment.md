@@ -1,18 +1,23 @@
-# Phase 1: Core Python & Automation
+ # Phase 6: DevOps & Deployment
 
 ## 🎯 Learning Goals
-- Python syntax, variables, loops, functions
-- File handling, modules, scripting
-- CLI automation projects
+- Git mastery, CI/CD basics
+- Docker for Python apps
+- Deployment (Heroku, Render, PythonAnywhere)
+- VS Code + SSH + GitHub Actions
 
 ## 📦 Tools
-- VS Code, Python 3.12+
-- Git, PowerShell / Terminal
+- Git, GitHub Actions
+- Docker, Docker Compose
+- Deployment platforms
 
 ## 🛠️ Hands-on Projects
-- File Organizer CLI
-- Automation scripts (renamer, downloader, etc.)
+- Dockerized Flask API
+- GitHub Action to auto-test & deploy
+- Deploy ML model to Flask + Render
 
 ## 📝 Weeks
-- [Week 1 - Syntax, Variables, Conditions](Week-1-Core-Python)
-- Week 2 - Loops, Functions, File Handling
+- Week 19 - GitHub + CI/CD
+- Week 20 - Docker for Python
+- Week 21 - Deployment (Flask/Django)
+- Week 22 - Automation Workflows
