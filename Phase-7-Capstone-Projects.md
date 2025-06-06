@@ -1,18 +1,25 @@
-# Phase 1: Core Python & Automation
+ # Phase 7: Capstone Projects
 
-## 🎯 Learning Goals
-- Python syntax, variables, loops, functions
-- File handling, modules, scripting
-- CLI automation projects
+## 🎯 Goal
+Build real-world projects that combine:
+- Core Python
+- Data Science / Machine Learning
+- Web Development (Flask/Django APIs)
 
-## 📦 Tools
-- VS Code, Python 3.12+
-- Git, PowerShell / Terminal
+## 🛠️ Capstone Ideas
+### 📊 1. ML-Powered Expense Tracker (Flask + Pandas + scikit-learn)
+- Tracks spending, classifies categories
+- Predictive analytics + REST API
 
-## 🛠️ Hands-on Projects
-- File Organizer CLI
-- Automation scripts (renamer, downloader, etc.)
+### 🧠 2. AI Resume Analyzer (Flask + NLP)
+- Upload resume → NLP processing
+- Keyword matching, improvement tips
 
-## 📝 Weeks
-- [Week 1 - Syntax, Variables, Conditions](Week-1-Core-Python)
-- Week 2 - Loops, Functions, File Handling
+### 🌐 3. Full-Stack Data Dashboard (Django + ML)
+- User login, upload CSV
+- Data cleaning, EDA, model training on the fly
+
+## 🎯 Showcase
+- Host live demo or deploy public version
+- Write detailed README and case study
+- Record video walkthrough (optional)
